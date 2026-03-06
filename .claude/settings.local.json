@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import game; import protocol; print\\(''模块导入成功''\\)\")",
+      "Bash(python -c \"import client; print\\(''客户端模块导入成功''\\)\")",
+      "Bash(python -c \"import server; print\\(''服务器模块导入成功''\\)\")",
+      "Bash(pip show pyinstaller)",
+      "Bash(pip install pyinstaller -q)"
+    ]
+  }
+}
